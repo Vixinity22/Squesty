@@ -1,26 +1,29 @@
 #!/bin/bash
 
 #temp ass variables organisation
+#uptime finna need to wait because i cant find a prop for it yet
 tempimg="0000000000000000000000000"
 device=$(adb shell getprop ro.hardware)
 devicenick=$(adb shell settings get global device_name)
 model=$(adb shell getprop ro.product.model)
 brand=$(adb shell getprop ro.product.brand)
-local=$(adb shell getprop persist.sys.locale)
-
-
+locale=$(adb shell getprop persist.sys.locale)
+incremental=$(adb shell getprop ro.build.version.incremental)
+becurityPatch=$(adb shell getprop ro.build.version.security_patch)
+branch=$(adb shell getprop ro.build.branch)
+serial=$(adb shell getprop ro.boot.serialno)
 
 Gui(){
     echo "$tempimg      $device@$devicenick"
     echo "$tempimg      -----------"
-    echo "$tempimg      incremental: $incremental"
-    echo "$tempimg      Uptime: $uptime"
-    echo "$tempimg      "
-    echo "$tempimg      "
-    echo "$tempimg      "
-    echo "$tempimg      "
-    echo "$tempimg      "
-    echo "$tempimg      "
+    echo "$tempimg      Device: $device"
+    echo "$tempimg      Model: $model"
+    echo "$tempimg      Brand: $brand"
+    echo "$tempimg      Serial: $serial"
+    echo "$tempimg      Incremental: $incremental"
+    echo "$tempimg      Security: $securityPatch"
+    echo "$tempimg      Branch: $branch"
+    echo "$tempimg      Locale: $locale"
 }
 Boot(){
     if command -v adb > /dev/null; then
