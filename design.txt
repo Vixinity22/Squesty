@@ -29,3 +29,21 @@ fast fetch example for design purpuses
           .===+==================+++++++:                 Disk (/run/media/bob/Homelab-Storage): 16.11 GiB / 28.25 GiB (57%) - ext4 [External]
            .-=======================+++:                  Local IP (enp2s0): ip
              ..........................                   
+
+adb shell getprop ro.product.model
+adb shell getprop ro.hardware
+adb shell settings get global device_name
+[persist.sys.locale]: [en-US]
+[persist.sys.timezone]: [America/Halifax]
+[persist.sys.usb.config]: [adb]
+[ro.boot.serialno]: [1WMHHB64CP2044]
+[ro.boot.verifiedbootstate]: [green]
+[ro.bootimage.build.version.incremental]: [52242990035800150]
+[ro.bootimage.build.version.release]: [14]
+[ro.bootimage.build.version.sdk]: [34]
+[ro.build.branch]: [releases-oculus-14.0-v207]
+[ro.config.alarm_alert]: [Alarm_Classic.ogg]
+[ro.config.notification_sound]: [OnTheHunt.ogg]
+[ro.build.version.security_patch]: [2026-06-04]
+[ro.organization_owned]: [false]
+[ro.product.brand]: [oculus]
