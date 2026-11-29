@@ -1,8 +1,9 @@
 #!/bin/bash
 
 #uptime finna need to wait because i cant find a prop for it yet
+#bugs(code breaking when device isnt connected)
 
-testingforthefuckingloveofgod(){
+Testingforthefuckingloveofgod(){
     tempimg="0000000000000000000000000";
     tempfill="                          ";
     device=$(adb shell getprop ro.hardware);
@@ -15,9 +16,9 @@ testingforthefuckingloveofgod(){
     branch=$(adb shell getprop ro.build.branch);
     serial=$(adb shell getprop ro.boot.serialno);
     persist=$(adb shell getprop persist.sys.usb.config);
-    Gui
 }
 Gui(){
+    clear
     echo "$tempimg      $device@$devicenick"
     echo "$tempimg      -----------"
     echo "$tempimg      Device: $device"
@@ -30,10 +31,21 @@ Gui(){
     echo "$tempimg      Locale: $locale"
     echo "$tempfill     Persist: $persist"
 }
+
+Shell(){
+    read burber
+    echo "$burber"
+}
+Functionf#cker3000(){
+    Testingforthefuckingloveofgod
+    clear
+    Gui
+    Shell
+}
+
 Boot(){
     if command -v adb > /dev/null; then
-        clear
-        testingforthefuckingloveofgod
+    Functionf#cker3000
     else 
         echo "This program requires \"ADB\" to be installed would you like to install it Y/N";
         read install
