@@ -1,7 +1,7 @@
--display quests incremental
--display ascii of wich headset currently connected
--headsets uptime
--more to be added but base display on fastfetch screen i planned
+-display quests incremental, yes
+-display ascii of wich headset currently connected, wip
+-headsets uptime, wip
+-display if incremental can be rooted
 
 
 

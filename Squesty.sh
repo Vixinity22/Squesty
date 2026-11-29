@@ -1,18 +1,22 @@
 #!/bin/bash
 
-#temp ass variables organisation
 #uptime finna need to wait because i cant find a prop for it yet
-tempimg="0000000000000000000000000"
-device=$(adb shell getprop ro.hardware)
-devicenick=$(adb shell settings get global device_name)
-model=$(adb shell getprop ro.product.model)
-brand=$(adb shell getprop ro.product.brand)
-locale=$(adb shell getprop persist.sys.locale)
-incremental=$(adb shell getprop ro.build.version.incremental)
-becurityPatch=$(adb shell getprop ro.build.version.security_patch)
-branch=$(adb shell getprop ro.build.branch)
-serial=$(adb shell getprop ro.boot.serialno)
 
+testingforthefuckingloveofgod(){
+    tempimg="0000000000000000000000000";
+    tempfill="                          ";
+    device=$(adb shell getprop ro.hardware);
+    devicenick=$(adb shell settings get global device_name);
+    model=$(adb shell getprop ro.product.model);
+    brand=$(adb shell getprop ro.product.brand);
+    locale=$(adb shell getprop persist.sys.locale);
+    incremental=$(adb shell getprop ro.build.version.incremental);
+    becurityPatch=$(adb shell getprop ro.build.version.security_patch);
+    branch=$(adb shell getprop ro.build.branch);
+    serial=$(adb shell getprop ro.boot.serialno);
+    persist=$(adb shell getprop persist.sys.usb.config);
+    Gui
+}
 Gui(){
     echo "$tempimg      $device@$devicenick"
     echo "$tempimg      -----------"
@@ -24,10 +28,12 @@ Gui(){
     echo "$tempimg      Security: $securityPatch"
     echo "$tempimg      Branch: $branch"
     echo "$tempimg      Locale: $locale"
+    echo "$tempfill     Persist: $persist"
 }
 Boot(){
     if command -v adb > /dev/null; then
-        Gui
+        clear
+        testingforthefuckingloveofgod
     else 
         echo "This program requires \"ADB\" to be installed would you like to install it Y/N";
         read install
