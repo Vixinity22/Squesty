@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #uptime finna need to wait because i cant find a prop for it yet
-deviceconnected(){
+Deviceconnected(){
     connection=$(adb get-state)
     if [[ "$connection" == '' ]]; then
         clear
@@ -12,7 +12,7 @@ deviceconnected(){
         echo "Headset connected"
     fi
 }
-Testingforthefuckingloveofgod(){
+variables(){
     tempimg="0000000000000000000000000";
     tempfill="                          ";
     device=$(adb shell getprop ro.hardware);
@@ -45,9 +45,9 @@ Shell(){
     read burber
     echo "$burber"
 }
-Functionf#cker3000(){
-    deviceconnected
-    Testingforthefuckingloveofgod
+States(){
+    Deviceconnected
+    Variables
     clear
     Gui
     Shell
@@ -55,7 +55,7 @@ Functionf#cker3000(){
 
 Boot(){
     if command -v adb > /dev/null; then
-    Functionf#cker3000
+    States
     else 
         echo "This program requires \"ADB\" to be installed would you like to install it Y/N";
         read install
