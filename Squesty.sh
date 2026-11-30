@@ -1,7 +1,6 @@
 #!/bin/bash
 
 #uptime finna need to wait because i cant find a prop for it yet
-#bugs(code breaking when device isnt connected)
 deviceconnected(){
     connection=$(adb get-state)
     if [[ "$connection" == '' ]]; then
