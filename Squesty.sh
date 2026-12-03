@@ -1,6 +1,6 @@
 #!/bin/bash
 
-#i realised that having the variables in a function it would just fully break my script, idk why last time testing didnt catch this issue
+
 tempimg="0000000000000000000000000";
 tempfill="                          ";
 device=$(adb shell getprop ro.hardware);
