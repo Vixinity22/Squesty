@@ -1,5 +1,19 @@
 #!/bin/bash
 
+#i realised that having the variables in a function it would just fully break my script, idk why last time testing didnt catch this issue
+tempimg="0000000000000000000000000";
+tempfill="                          ";
+device=$(adb shell getprop ro.hardware);
+devicenick=$(adb shell settings get global device_name);
+model=$(adb shell getprop ro.product.model);
+brand=$(adb shell getprop ro.product.brand);
+locale=$(adb shell getprop persist.sys.locale);
+incremental=$(adb shell getprop ro.build.version.incremental);
+becurityPatch=$(adb shell getprop ro.build.version.security_patch);
+branch=$(adb shell getprop ro.build.branch);
+serial=$(adb shell getprop ro.boot.serialno);
+persist=$(adb shell getprop persist.sys.usb.config);
+
 #uptime finna need to wait because i cant find a prop for it yet
 Deviceconnected(){
     connection=$(adb get-state)
@@ -11,20 +25,6 @@ Deviceconnected(){
     else
         echo "Headset connected"
     fi
-}
-variables(){
-    tempimg="0000000000000000000000000";
-    tempfill="                          ";
-    device=$(adb shell getprop ro.hardware);
-    devicenick=$(adb shell settings get global device_name);
-    model=$(adb shell getprop ro.product.model);
-    brand=$(adb shell getprop ro.product.brand);
-    locale=$(adb shell getprop persist.sys.locale);
-    incremental=$(adb shell getprop ro.build.version.incremental);
-    becurityPatch=$(adb shell getprop ro.build.version.security_patch);
-    branch=$(adb shell getprop ro.build.branch);
-    serial=$(adb shell getprop ro.boot.serialno);
-    persist=$(adb shell getprop persist.sys.usb.config);
 }
 Gui(){
     clear
@@ -47,7 +47,6 @@ Shell(){
 }
 States(){
     Deviceconnected
-    Variables
     clear
     Gui
     Shell
