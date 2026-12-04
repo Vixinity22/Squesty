@@ -25,7 +25,13 @@ Deviceconnected(){
         echo "Headset connected"
     fi
 }
+
+root(){
+
+}
+
 Gui(){
+    root()
     clear
     echo "$tempimg      $device@$devicenick"
     echo "$tempimg      -----------"

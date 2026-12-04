@@ -1,8 +1,8 @@
--display quests incremental, yes
--display ascii of wich headset currently connected, wip
--headsets uptime, wip
--display if incremental can be rooted
--add colors to the fastfetch
--add bat stats(Coverst)
--add thermals stats(Coverst)
--add led stats hopefully possible
+-display quests incremental                                                  |done
+-display ascii of wich headset currently connected                           |not working on it yet
+-headsets uptime                                                             |not working on it yet
+-display if incremental can be rooted                                        |wip
+-add colors to the fastfetch                                                 |not working on it yet
+-add bat stats(Coverst)                                                      |not working on it yet
+-add thermals stats(Coverst)                                                 |not working on it yet
+-add led stats hopefully possible                                            |not working on it yet
