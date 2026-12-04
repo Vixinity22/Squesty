@@ -26,7 +26,12 @@ Deviceconnected(){
 }
 
 root(){
-    command grep $incremental incrementals.json
+    rootcheck=$(grep $incremental incrementals.json)
+    if [[ "$rootcheck" == '' ]]; then
+        rootable="False"
+    else
+        rootable="True"
+    fi 
 }
 
 Gui(){
@@ -37,7 +42,7 @@ Gui(){
     echo "$tempimg      Model: $model"
     echo "$tempimg      Brand: $brand"
     echo "$tempimg      Serial: $serial"
-    echo "$tempimg      Incremental: $incremental"
+    echo "$tempimg      Incremental: $incremental, Rootable: $rootable"
     echo "$tempimg      Security: $securityPatch"
     echo "$tempimg      Branch: $branch"
     echo "$tempimg      Locale: $locale"
@@ -53,12 +58,13 @@ Shell(){
         exit) exit;;
         clear) clear;;
         test) root;;
+        *) command adb $command;;
     esac
-    command adb $command
     Shell
 }
 States(){
     Deviceconnected
+    root
     clear
     Gui
     Shell
