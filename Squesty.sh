@@ -13,7 +13,6 @@ securityPatch=$(adb shell getprop ro.build.version.security_patch);
 branch=$(adb shell getprop ro.build.branch);
 serial=$(adb shell getprop ro.boot.serialno);
 persist=$(adb shell getprop persist.sys.usb.config);
-
 Deviceconnected(){
     connection=$(adb get-state)
     if [[ "$connection" == '' ]]; then
@@ -27,11 +26,10 @@ Deviceconnected(){
 }
 
 root(){
-
+    command grep $incremental incrementals.json
 }
 
 Gui(){
-    root()
     clear
     echo "$tempimg      $device@$devicenick"
     echo "$tempimg      -----------"
@@ -54,7 +52,7 @@ Shell(){
     case $command in
         exit) exit;;
         clear) clear;;
-        test) echo "debuging";;
+        test) root;;
     esac
     command adb $command
     Shell
