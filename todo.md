@@ -6,3 +6,13 @@
 -add bat stats(Coverst)
 -add thermals stats(Coverst)
 -add led stats hopefully possible
+
+
+| test |
+|      |
+|      |
+|      |
+|      |
+|      |
+|      |
+|      |
