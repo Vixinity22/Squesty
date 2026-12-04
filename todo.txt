@@ -3,6 +3,6 @@
 -headsets uptime                                                             |not working on it yet
 -display if incremental can be rooted                                        |done
 -add colors to the fastfetch                                                 |not working on it yet
--add bat stats(Coverst)                                                      |not working on it yet
+-add bat stats(Coverst)                                                      |wip
 -add thermals stats(Coverst)                                                 |not working on it yet
 -add led stats hopefully possible                                            |not working on it yet
