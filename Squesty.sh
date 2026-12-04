@@ -1,6 +1,6 @@
 #!/bin/bash
 
-
+#uptime finna need to wait because i cant find a prop for it yet
 tempimg="0000000000000000000000000";
 tempfill="                          ";
 device=$(adb shell getprop ro.hardware);
@@ -9,12 +9,11 @@ model=$(adb shell getprop ro.product.model);
 brand=$(adb shell getprop ro.product.brand);
 locale=$(adb shell getprop persist.sys.locale);
 incremental=$(adb shell getprop ro.build.version.incremental);
-becurityPatch=$(adb shell getprop ro.build.version.security_patch);
+securityPatch=$(adb shell getprop ro.build.version.security_patch);
 branch=$(adb shell getprop ro.build.branch);
 serial=$(adb shell getprop ro.boot.serialno);
 persist=$(adb shell getprop persist.sys.usb.config);
 
-#uptime finna need to wait because i cant find a prop for it yet
 Deviceconnected(){
     connection=$(adb get-state)
     if [[ "$connection" == '' ]]; then
@@ -38,12 +37,21 @@ Gui(){
     echo "$tempimg      Security: $securityPatch"
     echo "$tempimg      Branch: $branch"
     echo "$tempimg      Locale: $locale"
-    echo "$tempfill     Persist: $persist"
+    echo "$tempimg      Persist: $persist"
+    echo ""
+    echo "Welcome to Squesty..."
 }
 
 Shell(){
-    read burber
-    echo "$burber"
+    read command
+    shopt -s nocasematch
+    case $command in
+        exit) exit;;
+        clear) clear;;
+        test) echo "debuging";;
+    esac
+    command adb $command
+    Shell
 }
 States(){
     Deviceconnected
@@ -58,6 +66,7 @@ Boot(){
     else 
         echo "This program requires \"ADB\" to be installed would you like to install it Y/N";
         read install
+        shopt -s nocasematch
         if [[ "$install" == "Y" ]]; then
             command sudo pacman -S android-tools
         else
