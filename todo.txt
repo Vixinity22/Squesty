@@ -3,6 +3,21 @@
 -headsets uptime                                                             |not working on it yet
 -display if incremental can be rooted                                        |done
 -add colors to the fastfetch                                                 |not working on it yet
--add bat stats(Coverst)                                                      |wip
+-add bat stats(Coverst)                                                      |done
 -add thermals stats(Coverst)                                                 |not working on it yet
 -add led stats hopefully possible                                            |not working on it yet
+-display ip                                                                  |not working on it yet
+-thumbstick pos display maybe                                                |not working on it yet
+
+-might switch to dumpsys instead
+
+//Stats
+CompanionService
+Battery
+"App Manager Package Store" see installed apps info
+"vent Ledger Entries" using these stats u can see when last ota got sent
+Strata
+Account
+user
+hardware_properties
+diskstats

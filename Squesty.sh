@@ -1,6 +1,19 @@
 #!/bin/bash
 
-#uptime finna need to wait because i cant find a prop for it yet
+#this organisation sucks so bad il give it to later me instead.
+Deviceconnected(){
+    connection=$(adb get-state)
+    if [[ "$connection" == '' ]]; then
+        clear
+        echo "No Headsets connected"
+        echo "Please connect your headset"
+        exit
+    else
+        echo "Headset connected"
+    fi
+}
+Deviceconnected
+
 tempimg="0000000000000000000000000";
 tempfill="                          ";
 device=$(adb shell getprop ro.hardware);
@@ -13,17 +26,9 @@ securityPatch=$(adb shell getprop ro.build.version.security_patch);
 branch=$(adb shell getprop ro.build.branch);
 serial=$(adb shell getprop ro.boot.serialno);
 persist=$(adb shell getprop persist.sys.usb.config);
-Deviceconnected(){
-    connection=$(adb get-state)
-    if [[ "$connection" == '' ]]; then
-        clear
-        echo "No Headsets connected"
-        echo "Please connect your headset"
-        exit
-    else
-        echo "Headset connected"
-    fi
-}
+battery=$(adb shell dumpsys battery | grep level: | sed  's/ //g');
+
+battery2="${battery//level:/}%"
 
 root(){
     rootcheck=$(grep $incremental incrementals.json)
@@ -32,6 +37,9 @@ root(){
     else
         rootable="True"
     fi 
+}
+sandbox(){
+    command adb shell dumpsys
 }
 
 Gui(){
@@ -47,7 +55,7 @@ Gui(){
     echo "$tempimg      Branch: $branch"
     echo "$tempimg      Locale: $locale"
     echo "$tempimg      Persist: $persist"
-    echo ""
+    echo "$tempfill     Battery: $battery2"
     echo "Welcome to Squesty..."
 }
 
@@ -57,13 +65,12 @@ Shell(){
     case $command in
         exit) exit;;
         clear) clear;;
-        test) root;;
+        test) sandbox;;
         *) command adb $command;;
     esac
     Shell
 }
 States(){
-    Deviceconnected
     root
     clear
     Gui
