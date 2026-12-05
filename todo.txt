@@ -4,7 +4,7 @@
 -display if incremental can be rooted                                        |done
 -add colors to the fastfetch                                                 |not working on it yet
 -add bat stats(Coverst)                                                      |done
--add thermals stats(Coverst)                                                 |not working on it yet
+-add thermals stats(Coverst)                                                 |wip
 -add led stats hopefully possible                                            |not working on it yet
 -display ip                                                                  |not working on it yet
 -thumbstick pos display maybe                                                |not working on it yet
