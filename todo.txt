@@ -9,7 +9,10 @@
 -display ip                                                                  |not working on it yet
 -thumbstick pos display maybe                                                |not working on it yet
 
+-add actual rooting method's onto Squesty (ports from already made ones like fugu and others)
 -might switch to dumpsys instead
+-add security to not brick headets by building files in specific areas
+-screen size detection to adjust fastfetch
 
 //Stats
 CompanionService
