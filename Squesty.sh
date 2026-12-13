@@ -39,12 +39,16 @@ root(){
     fi 
 }
 sandbox(){
-    
+    echo temp
 }
 
 Gui(){
     gputemp=$(adb shell cat /sys/class/kgsl/kgsl-3d0/temp)
     gputemp2="$((gputemp/1000)) degres"
+    #you might think this is dumb why i would do this....
+    #and you would be right
+    uptime=$(adb shell dumpsys DumpsysProxy | grep "Uptime")
+    uptime2="${uptime//Uptime: /}"
     clear
 
     echo "$tempimg      $device@$devicenick"
@@ -60,6 +64,7 @@ Gui(){
     echo "$tempimg      Persist: $persist"
     echo "$tempfill     Battery: $battery2"
     echo "$tempfill     Gpu temp: $gputemp2"
+    echo "$tempfill     Uptime: $uptime2"
     echo "Welcome to Squesty..."
 }
 

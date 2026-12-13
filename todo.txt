@@ -1,6 +1,6 @@
 -display quests incremental                                                  |done
 -display ascii of wich headset currently connected                           |not working on it yet
--headsets uptime                                                             |wip
+-headsets uptime                                                             |done
 -display if incremental can be rooted                                        |done
 -add colors to the fastfetch                                                 |not working on it yet
 -add bat stats(Coverst)                                                      |done
