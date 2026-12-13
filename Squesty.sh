@@ -26,8 +26,8 @@ securityPatch=$(adb shell getprop ro.build.version.security_patch);
 branch=$(adb shell getprop ro.build.branch);
 serial=$(adb shell getprop ro.boot.serialno);
 persist=$(adb shell getprop persist.sys.usb.config);
-battery=$(adb shell dumpsys battery | grep level: | sed  's/ //g');
 
+battery=$(adb shell dumpsys battery | grep level: | sed  's/ //g' );
 battery2="${battery//level:/}%"
 
 root(){
@@ -39,7 +39,9 @@ root(){
     fi 
 }
 sandbox(){
-    command adb shell dumpsys
+    gputemp=$(adb shell cat /sys/class/kgsl/kgsl-3d0/temp)
+    gputemp2="$((gputemp/1000)) degres"
+    echo $gputemp2
 }
 
 Gui(){

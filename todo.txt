@@ -24,3 +24,11 @@ Account
 user
 hardware_properties
 diskstats
+
+
+
+thermals:
+#gpu
+adb shell cat /sys/class/kgsl/kgsl-3d0/temp
+discovered reading cpu temps requires root
+realised a masive bug in my code, variables never refresh for newest info
