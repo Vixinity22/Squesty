@@ -1,22 +1,21 @@
--display quests incremental                                                  |done
--display ascii of wich headset currently connected                           |not working on it yet
--headsets uptime                                                             |done
--display if incremental can be rooted                                        |done
--add colors to the fastfetch                                                 |not working on it yet
--add bat stats(Coverst)                                                      |done
--add thermals stats(Coverst)                                                 |done but not fully
--add led stats hopefully possible                                            |not working on it yet
--display ip                                                                  |done
--thumbstick pos display maybe                                                |not working on it yet
-
+-[Features list]--------------------------------------------------------------[Progress]------[Comments]---------------------
+-display quests incremental                                                  | done          |
+-display ascii of wich headset currently connected                           | TODO          | Got to make the ascii
+-headsets uptime                                                             | done          |
+-display if incremental can be rooted                                        | done          |
+-add colors to the fastfetch                                                 | TODO          | Too lazy to work on
+-add bat stats(Coverst)                                                      | done          |
+-add thermals stats(Coverst)                                                 | done          |
+-add led stats hopefully possible                                            | TODO          | Requires root
+-display ip                                                                  | done          |
+-thumbstick pos display maybe                                                | TODO          | Too lazy again
+-[Not so much organised Features list]---------------------------------------------------------------------------------------
 -add actual rooting method's onto Squesty (ports from already made ones like fugu and others)
 -might switch to dumpsys instead
 -add security to not brick headets by building files in specific areas
 -screen size detection to adjust fastfetch
 -got to improve loading time or add loading screen
-
-
-//Stats
+-[Dumpsys things]------------------------------------------------------------------------------------------------------------
 CompanionService
 Battery
 "App Manager Package Store" see installed apps info
@@ -26,26 +25,19 @@ Account
 user
 hardware_properties
 diskstats
-
-
-
-thermals:
-#gpu
-adb shell cat /sys/class/kgsl/kgsl-3d0/temp
-discovered reading cpu temps requires root
-realised a masive bug in my code, variables never refresh for newest info
-
-
-0000000000000000000000000      hollywood@Quest 2                                        #to be changed to user@device
-0000000000000000000000000      -----------
-0000000000000000000000000      Device: hollywood
-0000000000000000000000000      Model: Quest 2
-0000000000000000000000000      Brand: oculus                                            #to be removed
-0000000000000000000000000      Serial: 1WMNHB69CP2026                                   #this isn't my real Serial
-0000000000000000000000000      Incremental: 52242990035800150, Rootable: True
-0000000000000000000000000      Security: 2026-06-04
-0000000000000000000000000      Branch: releases-oculus-14.0-v207
-0000000000000000000000000      Locale: en-US
-0000000000000000000000000      Persist: adb
-                               Battery: 100%
-                               Gpu temp: 26 degres
+-[Gui ]----------------------------------------------------------------------------------[Comments]---------------------------
+0000000000000000000000000      hollywood@Quest 2                                        |#to be changed to user@device
+0000000000000000000000000      -----------                                              |
+0000000000000000000000000      Device: hollywood                                        |
+0000000000000000000000000      Model: Quest 2                                           |
+0000000000000000000000000      Brand: oculus                                            |#to be removed
+0000000000000000000000000      Serial: 1WMNHB69CP2026                                   |#this isn't my real Serial
+0000000000000000000000000      Incremental: 52242990035800150, Rootable: True           |
+0000000000000000000000000      Security: 2026-06-04                                     |
+0000000000000000000000000      Branch: releases-oculus-14.0-v207                        |
+0000000000000000000000000      Locale: en-US                                            |
+0000000000000000000000000      Persist: adb                                             |
+                               Battery: 100%                                            |
+                               Gpu temp: 26 degres                                      |
+                               Uptime: 1 hours, 18 minutes, 1 seconds                   |
+                               IP Address: 0.0.0.0                                      |
