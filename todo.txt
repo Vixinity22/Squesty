@@ -26,12 +26,12 @@ user
 hardware_properties
 diskstats
 -[Gui ]----------------------------------------------------------------------------------[Comments]---------------------------
-0000000000000000000000000      hollywood@Quest 2                                        |#to be changed to user@device
+0000000000000000000000000      hollywood@Quest 2                                        | to be changed to user@device
 0000000000000000000000000      -----------                                              |
 0000000000000000000000000      Device: hollywood                                        |
 0000000000000000000000000      Model: Quest 2                                           |
-0000000000000000000000000      Brand: oculus                                            |#to be removed
-0000000000000000000000000      Serial: 1WMNHB69CP2026                                   |#this isn't my real Serial
+0000000000000000000000000      Brand: oculus                                            | to be removed
+0000000000000000000000000      Serial: 1WMNHB69CP2026                                   | this isn't my real Serial
 0000000000000000000000000      Incremental: 52242990035800150, Rootable: True           |
 0000000000000000000000000      Security: 2026-06-04                                     |
 0000000000000000000000000      Branch: releases-oculus-14.0-v207                        |
