@@ -26,18 +26,16 @@ user
 hardware_properties
 diskstats
 -[Gui ]----------------------------------------------------------------------------------[Comments]---------------------------
-0000000000000000000000000      hollywood@Quest 2                                        | to be changed to user@device
+0000000000000000000000000      Vixinity22@hollywood                                     |
 0000000000000000000000000      -----------                                              |
-0000000000000000000000000      Device: hollywood                                        |
-0000000000000000000000000      Model: Quest 2                                           |
-0000000000000000000000000      Brand: oculus                                            | to be removed
+0000000000000000000000000      Device: hollywood, Model: Quest 2                        |
 0000000000000000000000000      Serial: 1WMNHB69CP2026                                   | this isn't my real Serial
 0000000000000000000000000      Incremental: 52242990035800150, Rootable: True           |
 0000000000000000000000000      Security: 2026-06-04                                     |
 0000000000000000000000000      Branch: releases-oculus-14.0-v207                        |
+0000000000000000000000000      Uptime: 1 hours, 18 minutes, 1 seconds                   |
+0000000000000000000000000      Battery: 100%                                            |
+0000000000000000000000000      Gpu temp: 26 degres                                      |
 0000000000000000000000000      Locale: en-US                                            |
-0000000000000000000000000      Persist: adb                                             |
-                               Battery: 100%                                            |
-                               Gpu temp: 26 degres                                      |
-                               Uptime: 1 hours, 18 minutes, 1 seconds                   |
+                               Persist: adb                                             |
                                IP Address: 0.0.0.0                                      |
