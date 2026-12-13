@@ -45,7 +45,10 @@ sandbox(){
 }
 
 Gui(){
+    gputemp=$(adb shell cat /sys/class/kgsl/kgsl-3d0/temp)
+    gputemp2="$((gputemp/1000)) degres"
     clear
+
     echo "$tempimg      $device@$devicenick"
     echo "$tempimg      -----------"
     echo "$tempimg      Device: $device"
@@ -58,6 +61,7 @@ Gui(){
     echo "$tempimg      Locale: $locale"
     echo "$tempimg      Persist: $persist"
     echo "$tempfill     Battery: $battery2"
+    echo "$tempfill     Gpu temp: $gputemp2"
     echo "Welcome to Squesty..."
 }
 

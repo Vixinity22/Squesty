@@ -45,4 +45,5 @@ realised a masive bug in my code, variables never refresh for newest info
 0000000000000000000000000      Branch: releases-oculus-14.0-v207
 0000000000000000000000000      Locale: en-US
 0000000000000000000000000      Persist: adb
-                               Battery: 100%"
+                               Battery: 100%
+                               Gpu temp: 26 degres
