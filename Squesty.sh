@@ -49,6 +49,9 @@ Gui(){
     #and you would be right
     uptime=$(adb shell dumpsys DumpsysProxy | grep "Uptime")
     uptime2="${uptime//Uptime: /}"
+    
+    IP=$(adb shell dumpsys CompanionService | grep "Wifi IP address:")
+    IP2="${IP//Wifi IP address: /}"
     clear
 
     echo "$tempimg      $device@$devicenick"
@@ -65,6 +68,7 @@ Gui(){
     echo "$tempfill     Battery: $battery2"
     echo "$tempfill     Gpu temp: $gputemp2"
     echo "$tempfill     Uptime: $uptime2"
+    echo "$tempfill     IP Address: $IP2"
     echo "Welcome to Squesty..."
 }
 

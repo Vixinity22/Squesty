@@ -6,13 +6,15 @@
 -add bat stats(Coverst)                                                      |done
 -add thermals stats(Coverst)                                                 |done but not fully
 -add led stats hopefully possible                                            |not working on it yet
--display ip                                                                  |wip
+-display ip                                                                  |done
 -thumbstick pos display maybe                                                |not working on it yet
 
 -add actual rooting method's onto Squesty (ports from already made ones like fugu and others)
 -might switch to dumpsys instead
 -add security to not brick headets by building files in specific areas
 -screen size detection to adjust fastfetch
+-got to improve loading time or add loading screen
+
 
 //Stats
 CompanionService
