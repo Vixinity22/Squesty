@@ -26,6 +26,7 @@ securityPatch=$(adb shell getprop ro.build.version.security_patch);
 branch=$(adb shell getprop ro.build.branch);
 serial=$(adb shell getprop ro.boot.serialno);
 persist=$(adb shell getprop persist.sys.usb.config);
+user=$(adb shell dumpsys trust | grep User | sed 's/^.*"\([^"]*\)".*$/\1/')
 
 battery=$(adb shell dumpsys battery | grep level: | sed  's/ //g' );
 battery2="${battery//level:/}%"
@@ -54,20 +55,18 @@ Gui(){
     IP2="${IP//Wifi IP address: /}"
     clear
 
-    echo "$tempimg      $device@$devicenick"
+    echo "$tempimg      $user@$device"
     echo "$tempimg      -----------"
-    echo "$tempimg      Device: $device"
-    echo "$tempimg      Model: $model"
-    echo "$tempimg      Brand: $brand"
+    echo "$tempimg      Device: $device, Model: $model"
     echo "$tempimg      Serial: $serial"
     echo "$tempimg      Incremental: $incremental, Rootable: $rootable"
     echo "$tempimg      Security: $securityPatch"
     echo "$tempimg      Branch: $branch"
+    echo "$tempimg      Uptime: $uptime2"
+    echo "$tempimg      Battery: $battery2"
+    echo "$tempimg      Gpu temp: $gputemp2"
     echo "$tempimg      Locale: $locale"
-    echo "$tempimg      Persist: $persist"
-    echo "$tempfill     Battery: $battery2"
-    echo "$tempfill     Gpu temp: $gputemp2"
-    echo "$tempfill     Uptime: $uptime2"
+    echo "$tempfill     Persist: $persist"
     echo "$tempfill     IP Address: $IP2"
     echo "Welcome to Squesty..."
 }
