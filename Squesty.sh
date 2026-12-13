@@ -39,9 +39,7 @@ root(){
     fi 
 }
 sandbox(){
-    gputemp=$(adb shell cat /sys/class/kgsl/kgsl-3d0/temp)
-    gputemp2="$((gputemp/1000)) degres"
-    echo $gputemp2
+    
 }
 
 Gui(){
