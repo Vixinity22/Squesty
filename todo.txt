@@ -9,12 +9,14 @@
 -add led stats hopefully possible                                            | TODO          | Requires root
 -display ip                                                                  | done          |
 -thumbstick pos display maybe                                                | TODO          | Too lazy again
+-add loading screen or improve loading time                                  | TODO          | WIP
+-add warnings to limit users bricking their headsets                         | TODO          | Very needed because then headset = brick
+-port real root methods onto this project                                    | TODO          | Because very usefull
+
 -[Not so much organised Features list]---------------------------------------------------------------------------------------
--add actual rooting method's onto Squesty (ports from already made ones like fugu and others)
--might switch to dumpsys instead
--add security to not brick headets by building files in specific areas
 -screen size detection to adjust fastfetch
--got to improve loading time or add loading screen
+-library command to display users games library
+
 -[Dumpsys things]------------------------------------------------------------------------------------------------------------
 CompanionService
 Battery
@@ -25,6 +27,7 @@ Account
 user
 hardware_properties
 diskstats
+
 -[Gui ]----------------------------------------------------------------------------------[Comments]---------------------------
 0000000000000000000000000      Vixinity22@hollywood                                     |
 0000000000000000000000000      -----------                                              |
