@@ -9,8 +9,8 @@
 -add led stats hopefully possible                                            | TODO          | Requires root
 -display ip                                                                  | done          |
 -thumbstick pos display maybe                                                | TODO          | Too lazy again
--add loading screen or improve loading time                                  | TODO          | WIP
--add warnings to limit users bricking their headsets                         | TODO          | Very needed because then headset = brick
+-add loading screen or improve loading time                                  | done          | 
+-add warnings to limit users bricking their headsets                         | TODO          | Very needed because then headset = brick (WIP)
 -port real root methods onto this project                                    | TODO          | Because very usefull
 
 -[Not so much organised Features list]---------------------------------------------------------------------------------------
