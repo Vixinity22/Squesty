@@ -46,13 +46,15 @@ sandbox(){
 Gui(){
     gputemp=$(adb shell cat /sys/class/kgsl/kgsl-3d0/temp)
     gputemp2="$((gputemp/1000)) degres"
+    echo "Loading..."
     #you might think this is dumb why i would do this....
     #and you would be right
+    #found out this takes so long to filter thru, but you know what... this isn't my problem anymore
     uptime=$(adb shell dumpsys DumpsysProxy | grep "Uptime")
     uptime2="${uptime//Uptime: /}"
-    
     IP=$(adb shell dumpsys CompanionService | grep "Wifi IP address:")
     IP2="${IP//Wifi IP address: /}"
+    echo "Loaded"
     clear
 
     echo "$tempimg      $user@$device"
