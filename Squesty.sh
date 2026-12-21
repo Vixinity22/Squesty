@@ -71,6 +71,10 @@ Gui(){
     echo "$tempfill     Persist: $persist"
     echo "$tempfill     IP Address: $IP2"
     echo "Welcome to Squesty..."
+
+    echo "WARNING! Please know what you are doing in some incident's u may brick you're headset"
+    echo "WARNING! DO NOT WRITE TO /abl or /xbl, or then you would have a HARD BRICKED Headset"
+    echo ""
 }
 
 Shell(){
@@ -80,6 +84,8 @@ Shell(){
         exit) exit;;
         clear) clear;;
         test) sandbox;;
+        fastfetch) Gui;;
+        Home) Gui;;
         *) command adb $command;;
     esac
     Shell
